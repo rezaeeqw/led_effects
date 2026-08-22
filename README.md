@@ -1,5 +1,4 @@
-# led_effects
-Reusable LED effects and animations for Arduino projects.
+
 # led_effects
 Reusable LED effects and animations for Arduino projects.
 # Arm Decorative Cyberpunk – README
